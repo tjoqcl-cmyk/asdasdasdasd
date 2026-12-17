@@ -49,7 +49,6 @@ configurations {
 }
 
 dependencies {
-    shade('io.netty:netty-handler-proxy:4.0.23.Final') { transitive = false }
     shade('org.spongepowered:mixin:0.7.11-SNAPSHOT') {
         exclude module: 'launchwrapper'
         exclude module: 'guava'
